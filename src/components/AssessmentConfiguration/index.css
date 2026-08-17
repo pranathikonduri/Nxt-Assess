@@ -1,0 +1,61 @@
+.assessment-configuration {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.configuration-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.configuration-count {
+  min-width: 30px;
+  height: 30px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.answered-count {
+  background-color: #22c55e;
+  color: #ffffff;
+}
+
+.unanswered-count {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.configuration-label {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+@media screen and (max-width: 767px) {
+  .assessment-configuration {
+    gap: 20px;
+    padding: 14px 10px;
+  }
+
+  .configuration-item {
+    gap: 6px;
+  }
+
+  .configuration-label {
+    font-size: 12px;
+  }
+}

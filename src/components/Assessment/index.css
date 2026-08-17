@@ -1,0 +1,185 @@
+.assessment-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.assessment-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+.assessment-top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.assessment-top-section h1 {
+  color: #0f172a;
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  margin: 0;
+}
+
+.assessment-body {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.question-section {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.question-status {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.question-status p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.question-status span {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.assessment-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  gap: 16px;
+}
+
+.next-question-button,
+.submit-assessment-button {
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.next-question-button {
+  background-color: #0b69ff;
+}
+
+.submit-assessment-button {
+  background-color: #22c55e;
+  margin-left: auto;
+}
+
+.next-question-button:hover {
+  background-color: #0959d6;
+}
+
+.submit-assessment-button:hover {
+  background-color: #16a34a;
+}
+
+.loader-container {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader {
+  width: 45px;
+  height: 45px;
+  border: 5px solid #e2e8f0;
+  border-top-color: #0b69ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.failure-view {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.failure-image {
+  width: 250px;
+  max-width: 80%;
+}
+
+.failure-view h1 {
+  color: #0f172a;
+  font-size: 24px;
+  margin: 20px 0 8px;
+}
+
+.failure-view p {
+  color: #64748b;
+  margin: 0 0 20px;
+}
+
+.failure-view button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .assessment-content {
+    width: 92%;
+    padding: 20px 0;
+  }
+
+  .assessment-top-section h1 {
+    font-size: 22px;
+  }
+
+  .assessment-body {
+    flex-direction: column;
+  }
+
+  .question-section {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+  }
+
+  .question-status {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .assessment-actions {
+    flex-direction: column;
+  }
+
+  .next-question-button,
+  .submit-assessment-button {
+    width: 100%;
+    margin-left: 0;
+  }
+}

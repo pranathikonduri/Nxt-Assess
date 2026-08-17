@@ -1,0 +1,40 @@
+.timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.timer-label {
+  margin: 0;
+  color: #64748b;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.timer-value {
+  min-width: 75px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 767px) {
+  .timer-container {
+    padding: 12px;
+  }
+
+  .timer-value {
+    font-size: 16px;
+  }
+}
